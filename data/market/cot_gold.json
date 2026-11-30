@@ -10790,5 +10790,24 @@
   "mm_net": 102942.0,
   "other_net": 63190.0,
   "nonrept_net": 27618.0
+ },
+ {
+  "date": "2026-11-24",
+  "oi": 373563.0,
+  "prod_long": 12801.0,
+  "prod_short": 19922.0,
+  "swap_long": 20899.0,
+  "swap_short": 194578.0,
+  "mm_long": 122882.0,
+  "mm_short": 21471.0,
+  "other_long": 79825.0,
+  "other_short": 23887.0,
+  "nonrept_long": 43019.0,
+  "nonrept_short": 19568.0,
+  "prod_net": -7121.0,
+  "swap_net": -173679.0,
+  "mm_net": 101411.0,
+  "other_net": 55938.0,
+  "nonrept_net": 23451.0
  }
 ]
