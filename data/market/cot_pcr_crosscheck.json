@@ -32,9 +32,9 @@
   },
   "共振": {
    "n": 197,
-   "avg_ret": 0.63,
-   "median": -0.21,
-   "win_rate": 48.2
+   "avg_ret": 0.71,
+   "median": -0.13,
+   "win_rate": 49.2
   }
  },
  "by_direction": {
@@ -58,9 +58,9 @@
   },
   "共振·看空": {
    "n": 126,
-   "avg_ret": 0.86,
-   "median": 0.79,
-   "win_rate": 54.0
+   "avg_ret": 0.99,
+   "median": 1.1,
+   "win_rate": 55.6
   }
  },
  "detail": [
