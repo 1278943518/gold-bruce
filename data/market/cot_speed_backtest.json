@@ -17,15 +17,15 @@
   "rule": "他＝行情衰减/看空",
   "n": 37,
   "hit_rate": 45.9,
-  "avg_ret": 1.4,
+  "avg_ret": 1.42,
   "base_dir_rate": 38.0,
   "excess_pp": 8.0,
-  "excess_ret": -0.27,
+  "excess_ret": -0.26,
   "events": [
    [
     "2016-11-22",
     94.517,
-    6.76
+    7.3
    ],
    [
     "2016-12-27",
@@ -217,7 +217,7 @@
   "avg_ret": 1.74,
   "base_dir_rate": 62.0,
   "excess_pp": -10.6,
-  "excess_ret": 0.07,
+  "excess_ret": 0.06,
   "events": [
    [
     "2016-06-28",
