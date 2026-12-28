@@ -8,9 +8,9 @@
  "pcr_days": 20,
  "range": [
   "2024-01-02",
-  "2026-12-24"
+  "2026-12-28"
  ],
- "n_days": 771,
+ "n_days": 772,
  "buckets": {
   "单边": {
    "n": 222,
@@ -31,10 +31,10 @@
    "win_rate": 60.7
   },
   "共振": {
-   "n": 203,
-   "avg_ret": 0.65,
-   "median": -0.21,
-   "win_rate": 48.3
+   "n": 204,
+   "avg_ret": 0.52,
+   "median": -0.42,
+   "win_rate": 46.1
   }
  },
  "by_direction": {
@@ -57,10 +57,10 @@
    "win_rate": 65.3
   },
   "共振·看空": {
-   "n": 132,
-   "avg_ret": 0.88,
-   "median": 0.66,
-   "win_rate": 53.8
+   "n": 133,
+   "avg_ret": 0.68,
+   "median": 0.19,
+   "win_rate": 50.4
   }
  },
  "detail": [
