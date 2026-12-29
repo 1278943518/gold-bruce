@@ -8,9 +8,9 @@
  },
  "valid_from": "2016-06-28",
  "base": {
-  "n": 108,
-  "up_rate": 62.0,
-  "avg_ret": 1.64
+  "n": 109,
+  "up_rate": 61.5,
+  "avg_ret": 1.55
  },
  "prod": {
   "label": "蓝线·商业（Producer/Merchant）打顶",
@@ -18,9 +18,9 @@
   "n": 38,
   "hit_rate": 47.4,
   "avg_ret": 0.98,
-  "base_dir_rate": 38.0,
-  "excess_pp": 9.4,
-  "excess_ret": -0.66,
+  "base_dir_rate": 38.5,
+  "excess_pp": 8.8,
+  "excess_ret": -0.57,
   "events": [
    [
     "2016-11-22",
@@ -220,9 +220,9 @@
   "n": 35,
   "hit_rate": 51.4,
   "avg_ret": 1.74,
-  "base_dir_rate": 62.0,
-  "excess_pp": -10.6,
-  "excess_ret": 0.1,
+  "base_dir_rate": 61.5,
+  "excess_pp": -10.0,
+  "excess_ret": 0.19,
   "events": [
    [
     "2016-06-28",
