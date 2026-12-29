@@ -10,27 +10,27 @@
  "base": {
   "n": 109,
   "up_rate": 61.5,
-  "avg_ret": 1.54
+  "avg_ret": 1.55
  },
  "prod": {
   "label": "蓝线·商业（Producer/Merchant）打顶",
   "rule": "他＝行情衰减/看空",
   "n": 38,
   "hit_rate": 47.4,
-  "avg_ret": 0.98,
+  "avg_ret": 1.01,
   "base_dir_rate": 38.5,
   "excess_pp": 8.8,
-  "excess_ret": -0.57,
+  "excess_ret": -0.54,
   "events": [
    [
     "2016-11-22",
     94.517,
-    4.98
+    5.62
    ],
    [
     "2016-12-27",
     100.0,
-    6.7
+    7.35
    ],
    [
     "2018-05-22",
@@ -222,7 +222,7 @@
   "avg_ret": 1.74,
   "base_dir_rate": 61.5,
   "excess_pp": -10.0,
-  "excess_ret": 0.2,
+  "excess_ret": 0.19,
   "events": [
    [
     "2016-06-28",
